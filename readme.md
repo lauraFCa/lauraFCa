@@ -10,21 +10,15 @@
 
 <br/>
 
-**Top Languages:**  
-| JavaScript - 35% | HTML - 15%          | Python - 15% |
-| ---------------- | ------------------- | ------------ |
-| CSS - 12%        | RobotFramework - 8% | C - 4%       |
-| TypeScript - 4%  | Java - 4%           | PHP - 4%     |
+**What I've worked worked/experimented with before**:
 
-
-<br>
-
-<!--
-Most interesting stuff:
-
-[![Card One](./imgs/card-one.png)](https://github.com/lauraFCa/api-testing-frameworks)
-[![Card two](./imgs/card-two.png)](https://github.com/lauraFCa/financial-control-app)
-
-[![Card three](./imgs/card-three.png)](https://github.com/lauraFCa/pizzeria-management-system)
-[![Card four](./imgs/card-four.png)](https://github.com/lauraFCa/linkedin-api-python-interface)
--->
+&#8209; | &#8209; | &#8209; | &#8209; | &#8209;
+-- | -- | -- | -- | --
+**C#** | Selenium | Restsharp | MSTest | XUnit
+**JavaScript** | NodeJS | Express | Appium
+**TypeScript** | React | React Native | Playwright | 
+**Python** | Pandas | Dash | TKinter | Django
+**Java** | SpringBoot | |  | 
+**CI/CD** | YAML | Github Actions | Azure Devops
+**DB** | SQL Sever | MongoDB | CosmosDB | 
+**AI** | Claude Code | Github Copilot | 
